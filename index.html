@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>QLUAEXP</title>
+
+<!-- Yakışıklı font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:#777;
+    font-family:'Orbitron', sans-serif;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+/* Arka plan yazısı */
+.bg-text{
+    position:absolute;
+    font-size:70px;
+    letter-spacing:6px;
+    opacity:0.05;
+    user-select:none;
+    white-space:nowrap;
+}
+
+/* Ön yazılar */
+.content{
+    z-index:2;
+}
+
+.content h1{
+    font-size:48px;
+    color:#888;
+    margin-bottom:10px;
+}
+
+.content h2{
+    font-size:24px;
+    color:#666;
+}
+
+/* Footer */
+footer{
+    position:absolute;
+    bottom:20px;
+    width:100%;
+    text-align:center;
+    font-size:12px;
+    color:#555;
+}
+
+/* Instagram logo */
+.insta{
+    margin-top:10px;
+}
+
+.insta svg{
+    width:40px;
+    height:40px;
+    fill:#00ff66;
+    filter:drop-shadow(0 0 8px #00ff66);
+    transition:0.3s;
+}
+
+.insta svg:hover{
+    transform:scale(1.15);
+    filter:drop-shadow(0 0 14px #00ff66);
+}
+</style>
+</head>
+<body>
+
+<!-- Arka plan -->
+<div class="bg-text">EZİCİ GÜÇ TÜRKLÜĞÜNDÜR</div>
+
+<!-- Orta içerik -->
+<div class="content">
+    <h1>EZİCİ GÜÇ TÜRKLÜĞÜNDÜR</h1>
+    <h2>HACKED BY QLUAEXP</h2>
+</div>
+
+<!-- Arka plan müzik -->
+<audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+    <source src="music.m4a" type="audio/mp4">
+</audio>
+
+<!-- Alt kısım -->
+<footer>
+    © 2026 Tüm yasal hakları saklıdır.
+    <div class="insta">
+        <a href="https://instagram.com/qlu.aexxp/" target="_blank">
+            <svg viewBox="0 0 448 512">
+                <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.3 0-74.7-33.4-74.7-74.7s33.4-74.7 74.7-74.7 74.7 33.4 74.7 74.7-33.4 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.9-26.9 26.9-14.9 0-26.9-12-26.9-26.9s12-26.9 26.9-26.9 26.9 12 26.9 26.9zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9 26.2 26.2 58 34.4 93.9 36.2 37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.9 0-184.9z"/>
+            </svg>
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
